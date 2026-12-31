@@ -1,4 +1,16 @@
 {
   "schema": 1,
-  "updates": []
+  "updates": [
+    {
+      "base": "v0.8.7-r1",
+      "target": "v0.8.7-r2",
+      "edition": "cuda",
+      "sha256": "c4c746d40fb7a9c1a2e0043ba213a8dbd886619269870052b86233e812005d67",
+      "size": 85855760,
+      "parts": [
+        "packages/c4c746d40fb7a9c1a2e0043ba213a8dbd886619269870052b86233e812005d67.part00",
+        "packages/c4c746d40fb7a9c1a2e0043ba213a8dbd886619269870052b86233e812005d67.part01"
+      ]
+    }
+  ]
 }
